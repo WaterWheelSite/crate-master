@@ -8,10 +8,10 @@ ID formats are owned by the module that defines the entity; no placeholder IDs s
 | Family | Format | Owning file | Status | Count | Range / notes |
 |---|---|---|---|---|---|
 | Requirements | `REQ-<NNN>` | `registers/requirements.md` | Specified (Confirmed) | 26 | `REQ-001`..`REQ-026` |
-| Assumptions | `ASM-<NNN>` | `registers/assumptions.md` | Specified (Open — defaults applied) | 16 | `ASM-001`..`ASM-016` |
-| Decisions | `DEC-<NNN>` | `registers/decision-log.md` | Specified | 21 | `DEC-001`..`DEC-021` |
-| Open questions | `OQ-<NNN>` | `registers/open-questions.md` | Specified (11 default-applied, `OQ-012` HOLD) | 12 | `OQ-001`..`OQ-012` |
-| Risks | `RSK-<NNN>` | `registers/risk-register.md` | Specified (Open — mitigations active) | 16 | `RSK-001`..`RSK-016` |
+| Assumptions | `ASM-<NNN>` | `registers/assumptions.md` | Specified (Confirmed by user 2026-12-22 — DEC-022) | 16 | `ASM-001`..`ASM-016` |
+| Decisions | `DEC-<NNN>` | `registers/decision-log.md` | Specified | 22 | `DEC-001`..`DEC-022` |
+| Open questions | `OQ-<NNN>` | `registers/open-questions.md` | Specified (`OQ-001`..`OQ-011` resolved by DEC-022; `OQ-012` open — HOLD) | 12 | `OQ-001`..`OQ-012` |
+| Risks | `RSK-<NNN>` | `registers/risk-register.md` | Specified (15 open — mitigations active; `RSK-015` closed by DEC-022) | 16 | `RSK-001`..`RSK-016` |
 | Policy rows | `POL-<NNN>` | `registers/policy-register.md` | Specified (URLs checked 2026-12-22) | 10 | `POL-001`..`POL-010` |
 | Deliverables | `DEL-<NNN>` | `deliverable-manifest.md` | Specified | 27 | `DEL-001`..`DEL-027` |
 | Traceability rows | — | `registers/traceability.csv` | Specified | 327 | requirement 26, screen 18, level 30, memory_fragment 30, story_beat 39, character 4, control 13, object 22, mechanic 19, tutorial_prompt 16, reward 20, analytics_event 30, policy 10, sim_rule 21, animation 9, audio 7, asset 8, ethics 3, data 2 |
@@ -43,8 +43,8 @@ ID formats are owned by the module that defines the entity; no placeholder IDs s
 
 ## 2. Registers quick index
 
-- **Decisions:** `DEC-001` Standard preset · `002` output root · `003` repo creation · `004` title/slug · `005` classification axes · `006` reuse audit (plumber-master rejected; 3 patterns reused) · `007` crate rule model · `008` room schema + JSON samples · `009` content scope/counts · `010` accessibility kit + fonts · `011` presentation counts · `012` UI screens · `013` asset set + coverage · `014` Gate 4 HOLD · `015` Gate 6 HOLD · `016` policy register · `017` analytics design · `018` fresh cast/story · `019` technical baseline · `020` production approach · `021` design-QA evidence level.
-- **Open questions:** `OQ-001`..`OQ-011` Open with assumed defaults applied ("Keep defaults" resolves them); `OQ-012` Gate 4 prototype result — Open (HOLD).
+- **Decisions:** `DEC-001` Standard preset · `002` output root · `003` repo creation · `004` title/slug · `005` classification axes · `006` reuse audit (plumber-master rejected; 3 patterns reused) · `007` crate rule model · `008` room schema + JSON samples · `009` content scope/counts · `010` accessibility kit + fonts · `011` presentation counts · `012` UI screens · `013` asset set + coverage · `014` Gate 4 HOLD · `015` Gate 6 HOLD · `016` policy register · `017` analytics design · `018` fresh cast/story · `019` technical baseline · `020` production approach · `021` design-QA evidence level · `022` user confirmed all assumed defaults (resolves OQ-001..OQ-011; closes RSK-015).
+- **Open questions:** `OQ-001`..`OQ-011` Resolved by DEC-022 (user kept assumed defaults, 2026-12-22); `OQ-012` Gate 4 prototype result — Open (HOLD).
 - **Risks:** `RSK-001`..`RSK-016` (summary in `release-legal.md` §2.11).
 - **Ethics:** `ETH-001`..`ETH-034` all PASS at design level; 0 open FIX; build verification pending (`ethics-audit.md`).
 

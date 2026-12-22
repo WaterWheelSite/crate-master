@@ -45,3 +45,7 @@ Notes:
 - **Design delivered for all 19 ACTIVE modules:** `mechanics.md`, `simulation.md`, `reward-map.md`, `ethics-audit.md`, `levels.md`, `narrative.md`, `screens-and-ui.md`, `art-assets.md`, `animation-audio.md`, `analytics-privacy.md`, `technical-plan.md`, `accessibility-localization.md`, `test-notes.md`, `release-legal.md`, `asset-engine.md` (+ registers and `data/rooms/*.json`). The 4 NOT APPLICABLE modules remain N/A with the same reasons.
 - **Open activation-changing items:** OQ-001 (platform), OQ-002 (business model → would activate Monetization/Retention and require re-running `ethics-audit.md`, `analytics-privacy.md`, `release-legal.md`), OQ-010 (no-fail model → would change `simulation.md`, `mechanics.md`, UI and ethics).
 - **Gate outcomes:** Gate 4 = `HOLD — awaiting prototype test results` (OQ-012, DEC-014); Gate 6 = `HOLD — verification pending` (DEC-015). All other gates complete.
+
+## Defaults confirmation (2026-12-22)
+
+- The user replied **"Keep defaults"** (DEC-022): ASM-001..ASM-016 are Confirmed, OQ-001..OQ-011 are resolved and RSK-015 is closed. Module activation is unchanged: **19 ACTIVE / 4 NOT APPLICABLE / 0 BLOCKED**. Any future change to platform (OQ-001), business model (OQ-002 — would activate Monetization and Retention) or the no-fail model (OQ-010) requires re-running the affected sections and the ethics audit.

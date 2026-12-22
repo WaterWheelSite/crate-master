@@ -5,7 +5,7 @@
 - Preset: **Standard** (ASM-001; confirm OQ-003)
 - Repository: `https://github.com/WaterWheelSite/crate-master` (private; created 2026-12-22) — local repo root `C:\Work\crate-master`
 - Mode: **one-go mode** — the user asked to proceed without approval until the design and implementing plan is generated; Checkpoints 1–3 delivered in one response.
-- Last updated: 2026-12-22 (Gates 1, 2, 3, 5 complete; Gate 4 and Gate 6 assessed `HOLD`; Checkpoint 2 delivered and Checkpoint 3 handoff recorded)
+- Last updated: 2026-12-22 (Gates 1, 2, 3, 5 complete; Gate 4 and Gate 6 assessed `HOLD`; Checkpoint 2 delivered and Checkpoint 3 handoff recorded; **user confirmed all assumed defaults — DEC-022**)
 
 ## Gate checklist
 
@@ -23,7 +23,7 @@
 
 ## Next action
 
-**Checkpoint 2 / Checkpoint 3 handoff delivered.** Awaiting the user: (1) confirm the assumed defaults (reply "Keep defaults") to resolve `OQ-001`..`OQ-011`, or specify changes; (2) for Gate 4, build the greybox prototype P1 "The Dusty Shelf" and run the Round 1 5-player playtest per `test-notes.md` §4–§5 (`OQ-012`); (3) re-verify `POL-001`..`POL-010` at submission time.
+**Defaults confirmed by the user ("Keep defaults", DEC-022, 2026-12-22)** — `OQ-001`..`OQ-011` resolved, `ASM-001`..`ASM-016` Confirmed, `RSK-015` closed. Remaining work: (1) build the greybox prototype P1 "The Dusty Shelf" and run the Round 1 5-player playtest per `test-notes.md` §4–§5 (`OQ-012`, Gate 4 `HOLD`); (2) author the remaining 21 room records as `room-schema/1` and solver-verify; (3) build QA suite and Gate 6 verification; (4) re-verify `POL-001`..`POL-010` at submission time. Repo is private; make it public on user request.
 
 ## Module activation summary
 
@@ -37,10 +37,10 @@
 | Register | Open / total | Notes |
 |---|---|---|
 | REQ | 26 Confirmed / 26 | 0 Draft remaining |
-| ASM | 16 open (defaults applied in design) / 16 | User confirmation pending ("Keep defaults" resolves OQ-001..011) |
-| OQ | 12 open / 12 | `OQ-001`..`OQ-011` default-applied, user confirmation pending; `OQ-012` = Gate 4 HOLD |
-| DEC | 21 recorded / 21 | `DEC-001`..`DEC-021` |
-| RSK | 16 open (mitigations active) / 16 | none closed; summary in `release-legal.md` §2.11 |
+| ASM | 0 open / 16 | All 16 **Confirmed by user 2026-12-22 (DEC-022)** |
+| OQ | 1 open / 12 | `OQ-001`..`OQ-011` resolved by DEC-022; `OQ-012` open = Gate 4 HOLD |
+| DEC | 22 recorded / 22 | `DEC-001`..`DEC-022` (DEC-022 = user confirmed defaults) |
+| RSK | 15 open (mitigations active) / 16 | `RSK-015` closed by DEC-022; summary in `release-legal.md` §2.11 |
 | POL | 10 recorded / 10 | `POL-001`..`POL-010`, URLs checked 2026-12-22, next review 2027-03-22 |
 | TC | 115 specified / 115 | 0 executed on a build (HOLD) |
 | Traceability rows | 327 | all `TC-*`/`REQ-*` references resolve |
