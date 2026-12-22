@@ -2,36 +2,41 @@
 
 Preset: **Standard** (ASM-001) · Date: 2026-12-22 · Output root: `C:\Work\crate-master\.docs\gameplan\`
 
-Status values: `Planned` / `Written` / `N/A` / `Blocked`.
+Status values: `Planned` / `Written` / `N/A` / `Blocked`. Gate 4 = `HOLD — awaiting prototype test results` (`OQ-012`); Gate 6 = `HOLD — verification pending`.
 
-| ID | File | Purpose | Module | Status | Preset required |
-|---|---|---|---|---|---|
-| DEL-001 | `GAME-DESIGN.md` | Rebuilt master document | SKILL | Written (Gate 1 build) | All |
-| DEL-002 | `PROGRESS.md` | Gate/batch checklist | SKILL | Written | All |
-| DEL-003 | `profile.md` | Game Profile | SKILL | Written | All |
-| DEL-004 | `module-activation.md` | Module Activation Report | SKILL | Written | All |
-| DEL-005 | `reuse-register.csv` | Reuse audit | Reuse reference | Planned (Gate 2) | All |
-| DEL-006 | `mechanics.md` | Mechanic rules, controls, states, objects, hints, tutorial | Mechanics | Planned (Gate 3 Batch A) | All |
-| DEL-007 | `reward-map.md` | Reward map `DM-*` | Game feel and reward | Planned (Gate 3 Batch A) | All |
-| DEL-008 | `ethics-audit.md` | Ethics audit `ETH-*` | Ethics | Planned (Gate 3 Batch A) | All |
-| DEL-009 | `test-notes.md` | Test cases, prototype protocol | QA | Planned (Gate 3 Batch D) | All |
-| DEL-010 | `screens-and-ui.md` | Screens, flow, tokens, HUD | UI | Planned (Gate 3 Batch B) | Standard/Full |
-| DEL-011 | `levels.md` | Chapter/room structure, samples | Level design | Planned (Gate 3 Batch A) | If active (ACTIVE) |
-| DEL-012 | `narrative.md` | Story, world, cast, beats, memories | Narrative | Planned (Gate 3 Batch A) | If active (ACTIVE) |
-| DEL-013 | `economy.md` | Currencies, balance | Progression/economy | N/A — no currency, upgrades or shops in brief; linear unlock in `levels.md`; restored rooms, memories and shards are narrative/world state (ASM-016) | If active (NOT APPLICABLE) |
-| DEL-014 | `simulation.md` | Crate-grid system model | Simulation | Planned (Gate 3 Batch A) | If active (ACTIVE) |
-| DEL-015 | `ai-procedural.md` | AI/generation spec | AI/procedural | N/A — all 30 room records handcrafted; the Unmaking is authored story content, not an adaptive opponent; no procedural generation | If active (NOT APPLICABLE) |
-| DEL-016 | `art-assets.md` | Art direction, 2.5D look, asset register | Art and asset pipeline | Planned (Gate 3 Batch B) | Standard/Full |
-| DEL-017 | `animation-audio.md` | Animation, audio, haptics | Animation/Audio | Planned (Gate 3 Batch B) | If active (ACTIVE) |
-| DEL-018 | `monetization.md` | Ads, IAP, live ops | Monetization | N/A — assumed premium one-off (ASM-003, OQ-002); no ads, IAP, events or live ops | If active (NOT APPLICABLE) |
-| DEL-019 | `retention.md` | Retention layers | Retention | N/A — story-driven premium adventure; no daily loop, streaks or notifications requested | If active (NOT APPLICABLE) |
-| DEL-020 | `technical-plan.md` | Unity architecture, save, budgets, builds | Unity engineering | Planned (Gate 3 Batch D) | Standard/Full |
-| DEL-021 | `accessibility-localization.md` | Measurable accessibility and localization rules | Accessibility | Planned (Gate 3 Batch D) | Standard/Full |
-| DEL-022 | `analytics-privacy.md` | Events, KPIs, consent, privacy | Analytics | Planned (Gate 3 Batch C) | Standard/Full if active (ACTIVE) |
-| DEL-023 | `release-legal.md` | Store copy, age rating, privacy, licences, production plan | Release/Legal | Planned (Gate 3 Batch D) | Standard/Full |
-| DEL-024 | `asset-engine.md` | Asset prompts, every asset | Asset prompts | Planned (final step) | All (mandatory) |
-| DEL-025 | `registers/*` | Requirements, IDs, assumptions, decisions, OQs, risks, policy, traceability | SKILL | Written (Gate 1: all except `traceability.csv`); `traceability.csv` Planned (Gate 5) | Per preset |
-| DEL-026 | `deliverable-manifest.md` | This manifest | SKILL | Written | All |
-| DEL-027 | `data/rooms/*.json` | Machine-readable sample room data (`room-schema/1`) | Level design (data) | Planned (Gate 3) | Standard (sample data) |
+| ID | File | Purpose | Module | Status | Preset required | Owner | Dependencies | Acceptance criteria |
+|---|---|---|---|---|---|---|---|---|
+| DEL-001 | `GAME-DESIGN.md` | Rebuilt master document (all finished work) | SKILL | Written (v1.0.0 full rebuild) | All | Claude | All written sections | Complete at each step; rebuilt after every gate/batch |
+| DEL-002 | `PROGRESS.md` | Gate/batch checklist, next action, open counts | SKILL | Written | All | Claude | Registers | Current after every step |
+| DEL-003 | `profile.md` | Game Profile, classification axes, Experience Hypothesis, risks, smallest prototype | SKILL | Written (v1.0, Gate 1 archived in git history) | All | Claude | User brief, repo check | Gate 1 passes |
+| DEL-004 | `module-activation.md` | Module Activation Report | SKILL | Written (+ Gate 2–3 update note) | All | Claude | `profile.md`, classification-and-module-routing | Every module has status + reason |
+| DEL-005 | `reuse-register.csv` | Reuse audit (`REUSE`/`CONFIGURE`/`COMPOSE`/`EXTEND`/`NEW`/`REBUILD`) | Reuse reference | Written (Gate 2; 26 rows; `plumber-master` inspected) | All | Claude | Repo inspection (org repos incl. `plumber-master` Unity scripts + local project) | Gate 2 passes; no component claimed without evidence |
+| DEL-006 | `mechanics.md` | Core mechanic rules, controls (`CTRL-01..13`), states (`SYS-001..015`), win/undo, hints/assists, tutorial (`TUT-001..016`), objects (`OBJ-001..022`) & mechanics list (`MECH-001..019`) | Mechanics | Written | All | Claude | `profile.md`, `simulation.md`, `references/dimension-and-camera-guide.md` | Mechanics criteria pass; Psych Rationale per mechanic |
+| DEL-007 | `reward-map.md` | Reward map rows (`DM-001..020`) + 5-step colour-combo ladder | Game feel and reward | Written | All | Claude | `mechanics.md`, `templates/reward-map-template.md` | Every row complete with timing, level, reduced-motion version |
+| DEL-008 | `ethics-audit.md` | Ethics audit (`ETH-001..034`) over `EQ-01`..`EQ-21` + Thank You Test | Ethics | Written (design-stage PASS; build re-audit pending) | All | Claude | All design sections | Standard: full audit; every row PASS or FIX with owner, date, re-audit |
+| DEL-009 | `test-notes.md` | Test cases (`TC-*`, 115), prototype scope/protocol, Gate 4 (`HOLD`) and Gate 6 (`HOLD`) assessments | QA | Written (tests designed; not executed on a build) | All | Claude | `registers/requirements.md`, `references/quality-gates-and-validation.md` | Coverage per Standard preset; honest Gate 4 outcome (`HOLD` until tested) |
+| DEL-010 | `screens-and-ui.md` | Screen flow, 18 screens (`SCR-*`), design tokens, HUD, World Map, Memory Crate Ledger, settings, pause, Memory Crate Gateway, UI/MAP asset inventory | UI | Written | Standard/Full | Claude | `mechanics.md` | UI criteria pass |
+| DEL-011 | `levels.md` | Chapter/room structure, 30-room roster, mechanic matrix, difficulty curve, 9 sample rooms in full detail, solvability rules, data format | Level design | Written (9 samples design-QA verified 2026-12-22) | If level content active (ACTIVE) | Claude | `mechanics.md`, `simulation.md`, ASM-005, Standard sample count 5–10 | Sample count per preset; Level design criteria pass |
+| DEL-012 | `narrative.md` | Story, world, cast (`CH-01..04`), chapter beats (`STB-001..039`), memory fragments (`MEM-001..024`, `MEM-101..106`), the Unmaking, ending | Narrative | Written | If active (ACTIVE) | Claude | User brief, ASM-011/012 | Narrative criteria pass |
+| DEL-013 | `economy.md` | Currencies, balance, unlocks | Progression/economy | N/A — no currency, upgrades, shops or resource decisions in brief; linear chapter/room unlock owned by `levels.md`; restored rooms, memories and shards are narrative/world states (ASM-016) | If active (NOT APPLICABLE) | — | — | — |
+| DEL-014 | `simulation.md` | Crate-grid system model: action ticks, walk/push/jump/rotate, gravity & stacking, weights, plates/gates, Memory Seals, light-gates, floats, wind, hover, slots, completion, determinism & solver/validator contract | Simulation | Written (reference implementation run on 9 samples) | If active (ACTIVE) | Claude | `mechanics.md` | Simulation criteria pass |
+| DEL-015 | `ai-procedural.md` | AI/generation spec | AI/procedural | N/A — all 30 room records handcrafted; the Unmaking is authored story content, not an adaptive opponent; no procedural generation | If active (NOT APPLICABLE) | — | — | — |
+| DEL-016 | `art-assets.md` | Art direction, 2.5D look, dry↔rebuilt transformation rules, weight & symbol kit, asset contract, 146-ID asset register | Art and asset pipeline | Written | Standard/Full | Claude | `profile.md`, ASM-015 | Art criteria pass |
+| DEL-017 | `animation-audio.md` | Animation (`ANM-*`, 127), crate/Milo/mechanism motion, reconstruction blooms, memory/portal sequences, music (`MUS-001..014`), SFX (`60 base / 84 outputs`), haptics (`HAP-001..007`) | Animation/Audio | Written | If active (ACTIVE) | Claude | `mechanics.md`, `art-assets.md` | Animation/audio criteria pass |
+| DEL-018 | `monetization.md` | Ads, IAP, live ops | Monetization | N/A — assumed premium one-off (ASM-003, OQ-002); no ads, IAP, events or live ops | If active (NOT APPLICABLE) | — | — | — |
+| DEL-019 | `retention.md` | Retention layers and guardrails | Retention | N/A — story-driven premium adventure; no daily loop, streaks or notifications requested | If active (NOT APPLICABLE) | — | — | — |
+| DEL-020 | `technical-plan.md` | Unity architecture, action-tick driver, crate sim port, data schema, save incl. restored rooms/inner flags/shards, budgets, builds | Unity engineering | Written | Standard/Full | Claude | `mechanics.md`, `simulation.md`, `references/unity-production-standards.md` | Technical criteria pass |
+| DEL-021 | `accessibility-localization.md` | Measurable accessibility and localization rules (16 areas + variants table) | Accessibility | Written (measurement on build pending) | Standard/Full | Claude | `references/ethics.md` rule 13 | A11y criteria pass |
+| DEL-022 | `analytics-privacy.md` | Event list (`ANL-001..030`), KPIs incl. undo/stuck fairness guards, consent, privacy, kill switches | Analytics | Written | Standard/Full if active (ACTIVE) | Claude | REQ-024, ethics rule 14 | Analytics criteria pass |
+| DEL-023 | `release-legal.md` | Store copy, age rating, privacy, licence register (`LIC-001..015`), production plan, cut list, risk summary, incident handling | Release/Legal | Written | Standard/Full | Claude | ASM-002/004/014, all modules | Release criteria pass |
+| DEL-024 | `asset-engine.md` | Asset generation prompts, every asset, in batches (258 prompt rows + source-only + 111 procedural rows); coverage audit PASS | Asset prompts | Written (coverage audit PASS — zero missing prompts) | All (mandatory) | Claude | All asset IDs from DEL-016/017/010 | Coverage audit PASS; zero missing prompts |
+| DEL-025 | `registers/*` (`requirements.md` 26 Confirmed, `id-registry.md`, `assumptions.md` 16, `decision-log.md` 21, `open-questions.md` 12, `risk-register.md` 16, `policy-register.md` 10, `traceability.csv` 327 rows) | Requirements, IDs, assumptions, decisions, OQs, risks, policy, traceability | SKILL | Written (all registers current; `traceability.csv` Gate 5) | Per preset (Standard: core requirements) | Claude | All sections | Current after every step; IDs resolve everywhere |
+| DEL-026 | `deliverable-manifest.md` | This manifest | SKILL | Written | All | Claude | — | Every deliverable has status or `N/A — reason` |
+| DEL-027 | `data/rooms/LVL-01-01.json`, `data/rooms/LVL-04-06.json` | Machine-readable sample room data (`room-schema/1`) | Level design (data) | Written (validated by reference implementation 2026-12-22) | Standard (sample data) | Claude | `levels.md` §3; `simulation.md` §7.3 | Valid per schema; solver-validated at build (`TC-DAT-001/002`) |
 
-Rules: omitted deliverables are marked `N/A — reason`, never blank; no empty placeholder files are created for future steps; additional files referenced by an active module are added when that module is designed.
+Rules:
+- Omitted deliverables are marked `N/A — reason`, never blank.
+- No empty placeholder files are created for future steps; planned items are listed here and in `PROGRESS.md` only.
+- Additional files referenced by an active module would be added to this manifest when that module is designed. Files present in the package: 21 top-level files (incl. `asset-engine.md`, `reuse-register.csv`), 8 register files, 2 data files = 31 files; no additional file beyond this list is referenced.
+
+**Summary:** 27 deliverables — **23 Written**, **4 N/A** (`DEL-013`, `DEL-015`, `DEL-018`, `DEL-019`), **0 Blocked**, **0 Planned**.
