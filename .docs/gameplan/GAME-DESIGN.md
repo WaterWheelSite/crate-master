@@ -5,7 +5,7 @@
 | Field | Value |
 |---|---|
 | Game | Crate Master — The Architect of Lost Worlds |
-| Slug / repository | `crate-master` · `https://github.com/WaterWheelSite/crate-master` (private) · local `C:\Work\crate-master` |
+| Slug / repository | `crate-master` · `https://github.com/WaterWheelSite/crate-master` (public) · local `C:\Work\crate-master` |
 | Package version | **1.0.0** (Standard preset, ASM-001) · 2026-12-22 |
 | Output root | `C:\Work\crate-master\.docs\gameplan\` |
 | Status | Gates 1, 2, 3, 5 **complete**; Gate 4 = **HOLD — awaiting prototype test results** (`OQ-012`, DEC-014); Gate 6 = **HOLD — verification pending** (DEC-015) |
