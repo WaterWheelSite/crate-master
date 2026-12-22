@@ -1,0 +1,264 @@
+{
+  "schema": "room-schema/1",
+  "id": "LVL-04-06",
+  "chapter": 4,
+  "index": 6,
+  "name": "The Last Crate",
+  "type": "finale",
+  "difficulty": "expert",
+  "grid": {
+    "h": 9,
+    "w": 30,
+    "rows": [
+      "##############################",
+      "#.........#....#.........#...#",
+      "#.........#....#.........#...#",
+      "#.........#....#.........#...#",
+      "#.........#....#.........#...#",
+      "#.........#....#.........#...#",
+      "#.........#....#.........#...#",
+      "#........M.....G.........L..1#",
+      "###########_#############~~~~#"
+    ]
+  },
+  "milo": {
+    "cell": [
+      1,
+      7
+    ],
+    "facing": "E"
+  },
+  "crates": [
+    {
+      "id": "C1",
+      "cell": [
+        4,
+        7
+      ],
+      "weight": 2,
+      "size": "medium",
+      "symbol": "key",
+      "facing": "N",
+      "rotatable": true
+    },
+    {
+      "id": "C2",
+      "cell": [
+        13,
+        7
+      ],
+      "weight": 3,
+      "size": "large"
+    },
+    {
+      "id": "W1",
+      "cell": [
+        17,
+        7
+      ],
+      "weight": 2,
+      "size": "medium",
+      "symbol": "wave",
+      "special": "water"
+    },
+    {
+      "id": "L1",
+      "cell": [
+        21,
+        7
+      ],
+      "weight": 2,
+      "size": "medium",
+      "symbol": "sun",
+      "special": "light"
+    }
+  ],
+  "plates": [
+    {
+      "id": "P1",
+      "cell": [
+        11,
+        8
+      ],
+      "threshold": 3,
+      "gate": "G1"
+    }
+  ],
+  "gates": [
+    {
+      "id": "G1",
+      "cell": [
+        15,
+        7
+      ]
+    }
+  ],
+  "seals": [
+    {
+      "id": "S1",
+      "cell": [
+        9,
+        7
+      ],
+      "symbol": "key",
+      "port": "W"
+    }
+  ],
+  "light_gates": [
+    {
+      "id": "Lg1",
+      "cell": [
+        25,
+        7
+      ]
+    }
+  ],
+  "slots": [
+    {
+      "id": "D1",
+      "cell": [
+        28,
+        7
+      ],
+      "requires": "L1",
+      "marker": "1"
+    }
+  ],
+  "memory_id": "MEM-024",
+  "story_beats": [
+    "STB-028",
+    "STB-038"
+  ],
+  "tutorial": [],
+  "inner_room": "LVL-04-06M",
+  "expected": {
+    "min_ticks": 31,
+    "min_edits_note": "actions = ticks; Undo is free and not counted",
+    "reference_solution": [
+      {
+        "tick": 0,
+        "action": "move_right"
+      },
+      {
+        "tick": 1,
+        "action": "move_right"
+      },
+      {
+        "tick": 2,
+        "action": "move_right"
+      },
+      {
+        "tick": 3,
+        "action": "move_right"
+      },
+      {
+        "tick": 4,
+        "action": "move_right"
+      },
+      {
+        "tick": 5,
+        "action": "move_right"
+      },
+      {
+        "tick": 6,
+        "action": "jump"
+      },
+      {
+        "tick": 7,
+        "action": "rotate"
+      },
+      {
+        "tick": 8,
+        "action": "move_right"
+      },
+      {
+        "tick": 9,
+        "action": "move_right"
+      },
+      {
+        "tick": 10,
+        "action": "move_right"
+      },
+      {
+        "tick": 11,
+        "action": "move_right"
+      },
+      {
+        "tick": 12,
+        "action": "jump"
+      },
+      {
+        "tick": 13,
+        "action": "move_right"
+      },
+      {
+        "tick": 14,
+        "action": "move_left"
+      },
+      {
+        "tick": 15,
+        "action": "move_left"
+      },
+      {
+        "tick": 16,
+        "action": "move_right"
+      },
+      {
+        "tick": 17,
+        "action": "move_right"
+      },
+      {
+        "tick": 18,
+        "action": "move_right"
+      },
+      {
+        "tick": 19,
+        "action": "move_right"
+      },
+      {
+        "tick": 20,
+        "action": "move_right"
+      },
+      {
+        "tick": 21,
+        "action": "move_right"
+      },
+      {
+        "tick": 22,
+        "action": "jump"
+      },
+      {
+        "tick": 23,
+        "action": "move_right"
+      },
+      {
+        "tick": 24,
+        "action": "move_right"
+      },
+      {
+        "tick": 25,
+        "action": "move_right"
+      },
+      {
+        "tick": 26,
+        "action": "move_right"
+      },
+      {
+        "tick": 27,
+        "action": "move_right"
+      },
+      {
+        "tick": 28,
+        "action": "move_right"
+      },
+      {
+        "tick": 29,
+        "action": "move_right"
+      },
+      {
+        "tick": 30,
+        "action": "move_right"
+      }
+    ]
+  }
+}
